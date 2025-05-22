@@ -53,6 +53,6 @@ Gestion de batterie (optionnel) : L'exemple inclut une logique pour pousser la p
 .........................................................................................................
 action:
   - variables:
-      # Puissance réseau (fournie par un capteur comme un tore)
+      # Puissance réseau (fournie par un capteur comme un tore ou autre)
       puissance_reseau: >
         {{ states("sensor.yourenergyprobe") | float(0) }}   _ici # <<<<<<<< REMPLACER sensor.yourenergyprobe par votre sensor! >>>>>>>>
